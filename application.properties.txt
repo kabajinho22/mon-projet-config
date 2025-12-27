@@ -1,0 +1,12 @@
+# Configuration globale partagée
+
+# La variable obligatoire demandée dans le cahier des charges (adaptée)
+mes-config-ms.immobilier-last=10
+
+# Configuration H2 par défaut pour tous les services qui l'utiliseront
+spring.h2.console.enabled=true
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
